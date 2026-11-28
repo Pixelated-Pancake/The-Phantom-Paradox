@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://b6hnuw35mnn76"]
+
+[ext_resource type="Script" uid="uid://d1c8jcy8ysh6a" path="res://scripts/endscene.gd" id="1_m0gyy"]
+[ext_resource type="Texture2D" uid="uid://dnjeyhjle0fdt" path="res://assets/Background.png" id="1_pvywr"]
+[ext_resource type="Texture2D" uid="uid://6likam0ch44w" path="res://assets/Stelle.png" id="2_m0gyy"]
+[ext_resource type="FontFile" uid="uid://c4s1wbsgf6nht" path="res://assets/CormorantGaramond-Italic-VariableFont_wght.ttf" id="3_n53qy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
+bg_color = Color(0.98039216, 0.98039216, 0.8784314, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v5gy4"]
+bg_color = Color(0.98039216, 0.98039216, 0.8784314, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Control" type="Control" unique_id=1854060034]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m0gyy")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2125866067]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_pvywr")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1298879731]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 82.0
+offset_right = 1076.0
+offset_bottom = 582.0
+texture = ExtResource("2_m0gyy")
+
+[node name="return" type="Button" parent="." unique_id=1000727020]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 492.0
+offset_right = 513.0
+offset_bottom = 549.0
+theme_override_colors/font_color = Color(0.1254902, 0.1254902, 0.1254902, 1)
+theme_override_colors/font_hover_color = Color(0.1254902, 0.1254902, 0.1254902, 1)
+theme_override_fonts/font = ExtResource("3_n53qy")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_1vivr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_v5gy4")
+text = "RETURN HOME"
+
+[node name="Label" type="Label" parent="." unique_id=1227882420]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 113.0
+offset_right = 572.0
+offset_bottom = 500.0
+theme_override_fonts/font = ExtResource("3_n53qy")
+theme_override_font_sizes/font_size = 50
+text = "You found the Mystery Egg! It contained.... 1 BILLION CLAUDE TOKENS! Stelle is now happy :D Thanks for playing XD "
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[connection signal="pressed" from="return" to="." method="_on_return_pressed"]
