@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://millm00uttf1"]
+
+[ext_resource type="Texture2D" uid="uid://6likam0ch44w" path="res://assets/Stelle.png" id="1_odw8t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1vivr"]
+size = Vector2(65, 73.5)
+
+[node name="Claude Stelle" type="CharacterBody2D" unique_id=1324820167]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1256018177]
+position = Vector2(260, 583)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("1_odw8t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=846916728]
+position = Vector2(261.5, 582.75)
+shape = SubResource("RectangleShape2D_1vivr")
