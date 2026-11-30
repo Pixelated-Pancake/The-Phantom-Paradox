@@ -6,6 +6,7 @@
 - I followed a 20 min tutorial and added stuff like interaction, a homescree, an end menu, and stuff.
 - I started making another game (Project link: https://phantom.hackclub.com/projects/5817) buut it was too complex for what I had in mind so I made this to improve my skills.
 - I ALSO MADE ALLLLLLLL THE ASSETS MYSELF!! EVERYTHING FROM THE ANIMATED SPRITE TO THE TILEMAP TO THE BACKGROUND YAYYYYYYYY (I've attached Lapses of me making the stuff on libresprite so yk im not capping)
+- Misc issue, the github repo tracks 27% JS and 14% ish HTML, tho none of those were used. The only thing I did outside of godot was write this readme- (And pixel art by lapses)
 - And that brings me to my most prized asset (well, I didnt COMPLETELY make this cuz of stelle's pfp but) 
 
 
