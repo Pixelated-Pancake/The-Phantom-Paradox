@@ -19,7 +19,7 @@
 ![alt text](pics/image-2.png)
 
 ## AI Declaration
-- Not a lot :D I made a quiz game a few days ago and refered a lot of code for that. The only thing I looked up on YouTube was how to make the interaction between clelle and the mystery item work.
+- Not a lot :D I made a quiz game a few days ago andd I referred to it for code for basic stuff like scene changing and some other misc stuff. The only thing I looked up on YouTube was how to make the interaction between clelle and the mystery item work.
 
 ## Demo and Tech Stack
 - Made with Godot! Try it out on itch.io using this link: https://pixelatedpancake.itch.io/the-phantom-paradox
